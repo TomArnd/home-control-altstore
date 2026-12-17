@@ -21,6 +21,15 @@
       },
       "versions": [
         {
+          "version": "0.2.7",
+          "buildVersion": "202612172208",
+          "date": "2026-12-17T22:10:12+01:00",
+          "localizedDescription": "Fixes qBittorrent sign-in in the Media tab (qBittorrent 5 answers a good login differently)",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.7-202612172208/HomeControl.ipa",
+          "size": 5476109,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.6",
           "buildVersion": "202612172047",
           "date": "2026-12-17T20:49:34+01:00",
