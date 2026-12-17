@@ -1,0 +1,36 @@
+{
+  "name": "Home Control builds",
+  "identifier": "com.tomarnaud.homecontrol.source",
+  "subtitle": "Home control panel for iPhone",
+  "iconURL": "https://raw.githubusercontent.com/TomArnd/home-control-altstore/main/icon.png",
+  "apps": [
+    {
+      "name": "Home Control",
+      "bundleIdentifier": "com.tomarnaud.homecontrol.app",
+      "developerName": "Tom",
+      "subtitle": "Homelab and Home Assistant status",
+      "localizedDescription": "Status of the Mac mini, Home Assistant, Freebox, backups and media services, with restart, update, backup and AdGuard pause actions. Works at home or over WireGuard.",
+      "iconURL": "https://raw.githubusercontent.com/TomArnd/home-control-altstore/main/icon.png",
+      "tintColor": "3DDC84",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Talks to your home control panel and Home Assistant on the home network."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "buildVersion": "202612170206",
+          "date": "2026-12-17T02:07:01+01:00",
+          "localizedDescription": "First version: status of every machine and service, unit details, and restart, update, backup and AdGuard actions with confirmation. Sign in once with Authelia.",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.1.1-202612170206/HomeControl.ipa",
+          "size": 286916,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
