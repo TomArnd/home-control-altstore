@@ -21,6 +21,15 @@
       },
       "versions": [
         {
+          "version": "0.1.2",
+          "buildVersion": "202612170216",
+          "date": "2026-12-17T02:17:04+01:00",
+          "localizedDescription": "Sign-in fix: the app now offers password and one-time code, since passkeys can't work inside the app's sign-in page.",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.1.2-202612170216/HomeControl.ipa",
+          "size": 286512,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.1",
           "buildVersion": "202612170206",
           "date": "2026-12-17T02:07:01+01:00",
