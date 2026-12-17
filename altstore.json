@@ -21,6 +21,15 @@
       },
       "versions": [
         {
+          "version": "0.2.3",
+          "buildVersion": "202612170233",
+          "date": "2026-12-17T02:33:58+01:00",
+          "localizedDescription": "New home screen sections: Machines (Mac mini, HA Pi), Network & Energy (Freebox, WireGuard, AdGuard, Energy), Backups, and Services.",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.3-202612170233/HomeControl.ipa",
+          "size": 304935,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.2",
           "buildVersion": "202612170226",
           "date": "2026-12-17T02:27:07+01:00",
