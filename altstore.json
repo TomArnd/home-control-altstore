@@ -21,6 +21,15 @@
       },
       "versions": [
         {
+          "version": "0.2.1",
+          "buildVersion": "202612170220",
+          "date": "2026-12-17T02:20:23+01:00",
+          "localizedDescription": "Sign in with your passkey and Face ID: the app now uses the system sign-in sheet. Password sign-in is still there as a fallback.",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.1-202612170220/HomeControl.ipa",
+          "size": 294323,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.2",
           "buildVersion": "202612170216",
           "date": "2026-12-17T02:17:04+01:00",
