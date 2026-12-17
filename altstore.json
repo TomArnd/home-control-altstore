@@ -21,6 +21,15 @@
       },
       "versions": [
         {
+          "version": "0.2.2",
+          "buildVersion": "202612170226",
+          "date": "2026-12-17T02:27:07+01:00",
+          "localizedDescription": "Confirmations for restarts, updates, backups and sign-out now slide up from the bottom of the screen.",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.2-202612170226/HomeControl.ipa",
+          "size": 301975,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.1",
           "buildVersion": "202612170220",
           "date": "2026-12-17T02:20:23+01:00",
