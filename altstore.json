@@ -21,6 +21,15 @@
       },
       "versions": [
         {
+          "version": "0.2.5",
+          "buildVersion": "202612172029",
+          "date": "2026-12-17T20:31:16+01:00",
+          "localizedDescription": "Faster Home Assistant dashboard, clearer contrast, one sign-in screen, plain SSH errors, and UI polish across every screen",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.5-202612172029/HomeControl.ipa",
+          "size": 5421344,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.4",
           "buildVersion": "202612171526",
           "date": "2026-12-17T15:28:26+01:00",
