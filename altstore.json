@@ -21,6 +21,15 @@
       },
       "versions": [
         {
+          "version": "0.2.4",
+          "buildVersion": "202612171526",
+          "date": "2026-12-17T15:28:26+01:00",
+          "localizedDescription": "New Home Assistant tab: your HA dashboard redrawn natively, with live states, controls, history graphs and the cost-by-device charts. Also includes the Media tab, admin consoles and SSH terminal.",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.4-202612171526/HomeControl.ipa",
+          "size": 5399573,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.3",
           "buildVersion": "202612170233",
           "date": "2026-12-17T02:33:58+01:00",
