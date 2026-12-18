@@ -21,6 +21,15 @@
       },
       "versions": [
         {
+          "version": "0.2.8",
+          "buildVersion": "202612180142",
+          "date": "2026-12-18T01:44:14+01:00",
+          "localizedDescription": "Redesigned Home Assistant tab (grouped collapsible sections, jump bar, no Not-found tiles); no more random haptics",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.8-202612180142/HomeControl.ipa",
+          "size": 5508395,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.7",
           "buildVersion": "202612172208",
           "date": "2026-12-17T22:10:12+01:00",
