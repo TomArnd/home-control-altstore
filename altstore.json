@@ -23,6 +23,15 @@
       },
       "versions": [
         {
+          "version": "0.2.13",
+          "buildVersion": "202612200026",
+          "date": "2026-12-20T00:27:55+01:00",
+          "localizedDescription": "New Lock Screen widget: measured outside temperature with today's low and high",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.13-202612200026/HomeControl.ipa",
+          "size": 5646797,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.12",
           "buildVersion": "202612200016",
           "date": "2026-12-20T00:17:39+01:00",
@@ -101,15 +110,6 @@
           "localizedDescription": "New Home Assistant tab: your HA dashboard redrawn natively, with live states, controls, history graphs and the cost-by-device charts. Also includes the Media tab, admin consoles and SSH terminal.",
           "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.4-202612171526/HomeControl.ipa",
           "size": 5399573,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.2.3",
-          "buildVersion": "202612170233",
-          "date": "2026-12-17T02:33:58+01:00",
-          "localizedDescription": "New home screen sections: Machines (Mac mini, HA Pi), Network & Energy (Freebox, WireGuard, AdGuard, Energy), Backups, and Services.",
-          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.3-202612170233/HomeControl.ipa",
-          "size": 304935,
           "minOSVersion": "17.0"
         }
       ]
