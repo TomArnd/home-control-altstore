@@ -21,6 +21,15 @@
       },
       "versions": [
         {
+          "version": "0.2.11",
+          "buildVersion": "202612200000",
+          "date": "2026-12-20T00:02:07+01:00",
+          "localizedDescription": "Home screen and lock screen widgets for Home Assistant entities (iOS)",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.11-202612200000/HomeControl.ipa",
+          "size": 5609065,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.10",
           "buildVersion": "202612192131",
           "date": "2026-12-19T21:33:03+01:00",
@@ -99,15 +108,6 @@
           "localizedDescription": "Confirmations for restarts, updates, backups and sign-out now slide up from the bottom of the screen.",
           "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.2-202612170226/HomeControl.ipa",
           "size": 301975,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.2.1",
-          "buildVersion": "202612170220",
-          "date": "2026-12-17T02:20:23+01:00",
-          "localizedDescription": "Sign in with your passkey and Face ID: the app now uses the system sign-in sheet. Password sign-in is still there as a fallback.",
-          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.1-202612170220/HomeControl.ipa",
-          "size": 294323,
           "minOSVersion": "17.0"
         }
       ]
