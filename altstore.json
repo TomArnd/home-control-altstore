@@ -21,6 +21,15 @@
       },
       "versions": [
         {
+          "version": "0.2.10",
+          "buildVersion": "202612192131",
+          "date": "2026-12-19T21:33:03+01:00",
+          "localizedDescription": "Home tab: full-screen device pages, idle colour",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.10-202612192131/HomeControl.ipa",
+          "size": 5524098,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.9",
           "buildVersion": "202612192113",
           "date": "2026-12-19T21:15:10+01:00",
@@ -99,15 +108,6 @@
           "localizedDescription": "Sign in with your passkey and Face ID: the app now uses the system sign-in sheet. Password sign-in is still there as a fallback.",
           "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.1-202612170220/HomeControl.ipa",
           "size": 294323,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.2",
-          "buildVersion": "202612170216",
-          "date": "2026-12-17T02:17:04+01:00",
-          "localizedDescription": "Sign-in fix: the app now offers password and one-time code, since passkeys can't work inside the app's sign-in page.",
-          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.1.2-202612170216/HomeControl.ipa",
-          "size": 286512,
           "minOSVersion": "17.0"
         }
       ]
