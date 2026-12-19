@@ -21,6 +21,15 @@
       },
       "versions": [
         {
+          "version": "0.2.9",
+          "buildVersion": "202612192113",
+          "date": "2026-12-19T21:15:10+01:00",
+          "localizedDescription": "Home tab: tap devices to open Media/HA features",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.9-202612192113/HomeControl.ipa",
+          "size": 5522671,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.8",
           "buildVersion": "202612180142",
           "date": "2026-12-18T01:44:14+01:00",
@@ -99,15 +108,6 @@
           "localizedDescription": "Sign-in fix: the app now offers password and one-time code, since passkeys can't work inside the app's sign-in page.",
           "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.1.2-202612170216/HomeControl.ipa",
           "size": 286512,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.1",
-          "buildVersion": "202612170206",
-          "date": "2026-12-17T02:07:01+01:00",
-          "localizedDescription": "First version: status of every machine and service, unit details, and restart, update, backup and AdGuard actions with confirmation. Sign in once with Authelia.",
-          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.1.1-202612170206/HomeControl.ipa",
-          "size": 286916,
           "minOSVersion": "17.0"
         }
       ]
