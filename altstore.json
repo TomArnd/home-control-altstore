@@ -23,6 +23,15 @@
       },
       "versions": [
         {
+          "version": "0.2.15",
+          "buildVersion": "202612200051",
+          "date": "2026-12-20T00:53:20+01:00",
+          "localizedDescription": "Widgets: retry dropped connections, show last known value offline",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.15-202612200051/HomeControl.ipa",
+          "size": 5658423,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.14",
           "buildVersion": "202612200038",
           "date": "2026-12-20T00:40:35+01:00",
@@ -101,15 +110,6 @@
           "localizedDescription": "Fixes the electricity charts on the Home Assistant tab: daily and monthly usage by device (with the bathroom heater and the \u20ac/kWh switch) and live consumption now draw natively.",
           "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.6-202612172047/HomeControl.ipa",
           "size": 5473571,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.2.5",
-          "buildVersion": "202612172029",
-          "date": "2026-12-17T20:31:16+01:00",
-          "localizedDescription": "Faster Home Assistant dashboard, clearer contrast, one sign-in screen, plain SSH errors, and UI polish across every screen",
-          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.5-202612172029/HomeControl.ipa",
-          "size": 5421344,
           "minOSVersion": "17.0"
         }
       ]
