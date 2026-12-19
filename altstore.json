@@ -23,6 +23,15 @@
       },
       "versions": [
         {
+          "version": "0.2.14",
+          "buildVersion": "202612200038",
+          "date": "2026-12-20T00:40:35+01:00",
+          "localizedDescription": "Widgets: pick an icon for each entity",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.14-202612200038/HomeControl.ipa",
+          "size": 5652825,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.13",
           "buildVersion": "202612200026",
           "date": "2026-12-20T00:27:55+01:00",
@@ -101,15 +110,6 @@
           "localizedDescription": "Faster Home Assistant dashboard, clearer contrast, one sign-in screen, plain SSH errors, and UI polish across every screen",
           "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.5-202612172029/HomeControl.ipa",
           "size": 5421344,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.2.4",
-          "buildVersion": "202612171526",
-          "date": "2026-12-17T15:28:26+01:00",
-          "localizedDescription": "New Home Assistant tab: your HA dashboard redrawn natively, with live states, controls, history graphs and the cost-by-device charts. Also includes the Media tab, admin consoles and SSH terminal.",
-          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.4-202612171526/HomeControl.ipa",
-          "size": 5399573,
           "minOSVersion": "17.0"
         }
       ]
