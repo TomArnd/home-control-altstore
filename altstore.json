@@ -23,6 +23,15 @@
       },
       "versions": [
         {
+          "version": "0.2.16",
+          "buildVersion": "202612200109",
+          "date": "2026-12-20T01:11:32+01:00",
+          "localizedDescription": "Outside widget: M\u00e9t\u00e9o-France forecast",
+          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.16-202612200109/HomeControl.ipa",
+          "size": 5658850,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.15",
           "buildVersion": "202612200051",
           "date": "2026-12-20T00:53:20+01:00",
@@ -101,15 +110,6 @@
           "localizedDescription": "Fixes qBittorrent sign-in in the Media tab (qBittorrent 5 answers a good login differently)",
           "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.7-202612172208/HomeControl.ipa",
           "size": 5476109,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.2.6",
-          "buildVersion": "202612172047",
-          "date": "2026-12-17T20:49:34+01:00",
-          "localizedDescription": "Fixes the electricity charts on the Home Assistant tab: daily and monthly usage by device (with the bathroom heater and the \u20ac/kWh switch) and live consumption now draw natively.",
-          "downloadURL": "https://github.com/TomArnd/home-control-altstore/releases/download/v0.2.6-202612172047/HomeControl.ipa",
-          "size": 5473571,
           "minOSVersion": "17.0"
         }
       ]
